@@ -1,6 +1,6 @@
 from collections import Counter
 
-file = open("C:/Users/Miles/OneDrive/Documents/GitHub/AdventOfCodeSolutions/Day 1/input.txt", "r")
+file = open("input.txt", "r")
 ids = []
 
 for line in file:
